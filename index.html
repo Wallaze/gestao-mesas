@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestão de Mesas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- MENU LATERAL -->
+  <aside id="side-menu">
+    <div class="menu-header">
+      <div class="logo">🍽️</div>
+      <div class="menu-icon">☰</div>
+    </div>
+    <ul class="menu-list">
+      <li class="mesa-item ocupado">Mesa 1</li>
+      <li class="mesa-item ocupado">Mesa 2</li>
+      <li class="mesa-item reservado">Mesa 3</li>
+      <li class="mesa-item livre">Mesa 4</li>
+      <li class="mesa-item livre">Mesa 5</li>
+    </ul>
+    <div class="nova-mesa">+ Nova Mesa</div>
+  </aside>
+
+  <!-- LEGENDA -->
+  <header>
+    <span class="legend"><span class="circle livre"></span> Livre</span>
+    <span class="legend"><span class="circle ocupado"></span> Ocupado</span>
+    <span class="legend"><span class="circle reservado"></span> Reservado</span>
+  </header>
+
+  <!-- ÁREA PRINCIPAL COM MAPA -->
+  <main id="restaurant-area">
+    <div class="mapa-container">
+      <img src="assets/01.png" alt="Mapa do restaurante" class="background-map">
+      <div class="tables-container">
+        <div class="table livre" data-status="livre" draggable="true" style="left: 300px; top: 100px;">1</div>
+        <div class="table ocupado" data-status="ocupado" draggable="true" style="left: 400px; top: 100px;">2</div>
+        <div class="table reservado" data-status="reservado" draggable="true" style="left: 500px; top: 100px;">3</div>
+        <div class="table livre" data-status="livre" draggable="true" style="left: 600px; top: 100px;">4</div>
+        <div class="table ocupado" data-status="ocupado" draggable="true" style="left: 700px; top: 100px;">5</div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
